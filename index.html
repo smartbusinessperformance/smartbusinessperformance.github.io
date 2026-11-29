@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=3c056b2d-1426-49c3-854b-5692d92f93f5
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<title>Smart Business Performance – Sitio web</title>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 200 200%27%3E%3Crect width=%27200%27 height=%27200%27 rx=%2740%27 fill=%27%23131F32%27/%3E%3Cg transform=%27translate(26 9) scale(.93)%27%3E%3Cpath d=%27M62 0 L0 146 C30 112 62 86 80 86 C86 86 88 90 92 96 L155 178 C158 180 157 176 153 168 C130 120 90 60 62 0 Z%27 fill=%27%23D4B55A%27/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Lato',system-ui,sans-serif;color:#131F32;background:#F6F7F4}
+a{color:#8A6D1F}a:hover{color:#6B5314}
+html{scroll-behavior:smooth}
+.nav-btn{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border:1.5px solid #D4B55A;border-radius:6px;color:#F6F7F4;background:#1B2A42;font-weight:700;font-size:17px;text-decoration:none}
+.nav-btn:hover{background:#D4B55A;color:#131F32}
+.nav-btn-main{background:#D4B55A;color:#131F32}
+.nav-btn-main:hover{background:#F6F7F4;border-color:#F6F7F4;color:#131F32}
+.pair{display:flex;align-items:stretch}
+.thread{position:relative;flex:0 0 120px;display:flex;align-items:center;justify-content:center}
+.thread-line{position:absolute;left:0;right:0;top:50%;height:6px;margin-top:-3px;border-radius:3px;background:linear-gradient(90deg,#D4B55A,#7ADFB0)}
+.thread-node{position:relative;width:46px;height:46px;border-radius:50%;background:#FFFFFF;border:3px solid #7ADFB0;display:flex;align-items:center;justify-content:center}
+.thread-cap{position:absolute;top:calc(50% + 34px);left:0;right:0;text-align:center;font-size:13px;font-weight:700;line-height:1.25;color:#131F32}
+.sbar{display:none}
+@media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+@keyframes rvUp{from{opacity:0;transform:translateY(120px) scale(.95)}to{opacity:1;transform:none}}
+@keyframes heroAway{from{opacity:1;transform:none}to{opacity:.12;transform:translateY(-60px)}}
+@keyframes artAway{from{opacity:1;transform:none}to{opacity:.15;transform:translateY(110px) rotate(10deg) scale(.9)}}
+@keyframes barGrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes lineDraw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes nodePop{from{transform:scale(.3);opacity:0}to{transform:none;opacity:1}}
+.rv{animation:rvUp linear both;animation-timeline:view();animation-range:entry 0% entry 80%}
+.stg>.rv:nth-child(2){animation-range:entry 8% entry 88%}
+.stg>.rv:nth-child(3){animation-range:entry 16% entry 96%}
+.hero-copy{animation:heroAway linear both;animation-timeline:scroll(root);animation-range:0 640px}
+.hero-art{animation:artAway linear both;animation-timeline:scroll(root);animation-range:0 760px}
+.sbar{display:block;position:fixed;top:0;left:0;right:0;height:4px;z-index:60;transform-origin:0 50%;background:linear-gradient(90deg,#D4B55A,#7ADFB0);animation:barGrow linear both;animation-timeline:scroll(root)}
+.thread-line{transform-origin:left center;animation:lineDraw linear both;animation-timeline:view();animation-range:entry 20% cover 35%}
+.thread-node{animation:nodePop linear both;animation-timeline:view();animation-range:entry 20% cover 30%}
+}}
+@media (prefers-reduced-motion:no-preference){@keyframes orbSpin{to{transform:rotate(360deg)}}@keyframes orbSpinR{to{transform:rotate(-360deg)}}@keyframes sunPulse{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.55);opacity:0}}.orb{animation:orbSpin var(--T) linear infinite;transform-origin:240px 240px}.ctr{animation:orbSpinR var(--T) linear infinite;transform-origin:0 0}.sunpulse{transform-box:fill-box;transform-origin:center;animation:sunPulse 3.4s ease-out infinite}}
+.gal2{display:flex;flex-direction:column;gap:12px}.gr{display:flex;gap:12px}.gal2 .gal-i{aspect-ratio:var(--r);flex:var(--r) 1 0;min-width:0}.gal2 .gal-i img{object-position:50% 50%!important}@media (max-width:760px){.gr{flex-wrap:wrap;gap:8px}.gal2 .gal-i{flex:1 1 calc(50% - 4px)}.gal2 .gal-i.ls{flex:1 1 100%}}.gal{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:12px}.gal-i{position:relative;margin:0;border-radius:12px;overflow:hidden;background:#EFEBDD;box-shadow:0 2px 8px rgba(19,31,50,.08)}.g2{grid-column:span 3}.g3{grid-column:span 4}.gal-i img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}.gal-i:hover img{transform:scale(1.05)}.gal-i figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 8px;color:#fff;font-weight:700;font-size:12px;background:linear-gradient(to top,rgba(19,31,50,.78),rgba(19,31,50,0))}@media (max-width:760px){.gal{grid-template-columns:repeat(6,1fr);grid-auto-rows:130px;gap:8px}.g2{grid-column:span 3}.g3{grid-column:span 2}}
+.hbtn{transition:box-shadow .25s ease,transform .25s ease,filter .25s ease,background .25s ease}.hbtn:hover{box-shadow:0 0 24px rgba(212,181,90,.6);transform:translateY(-2px);filter:brightness(1.1)}.hbtn2:hover{background:rgba(212,181,90,.14)}.hbtn:focus-visible{box-shadow:0 0 24px rgba(212,181,90,.6)}
+.hero-art{flex:0 0 460px;display:block;margin-right:-30px}@media (max-width:1000px){.hero-copy{flex:1 1 100%!important;max-width:none!important}.hero-art{flex:none;width:min(100%,400px);margin:36px auto 0}.hero-art svg{width:100%;height:auto;display:block}}@media (max-width:820px){.pair{flex-direction:column}.pcard{flex:none!important;width:100%;box-sizing:border-box}.thread{flex:0 0 88px}.thread-cap{top:50%;left:calc(50% + 32px);right:auto;transform:translateY(-50%);text-align:left;white-space:nowrap;font-size:13px}.thread-line{left:50%;right:auto;top:0;bottom:0;height:auto;width:6px;margin:0 0 0 -3px;background:linear-gradient(180deg,#D4B55A,#7ADFB0)}}
+</style>
+</helmet>
+<div style="width:100%;overflow-x:clip;background:#F6F7F4;font-family:'Lato',system-ui,sans-serif;color:#131F32">
+<div class="sbar"></div>
+
+<!-- HERO -->
+<div style="background:#131F32;color:#F6F7F4">
+  <div style="max-width:1120px;margin:0 auto;padding:0 32px">
+    <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:24px 0">
+      <div style="display:flex;align-items:center;gap:20px">
+        <svg width="72" height="82" viewBox="0 0 160 182" role="img" aria-label="Logo SBP"><path d="M62 0 L0 146 C30 112 62 86 80 86 C86 86 88 90 92 96 L155 178 C158 180 157 176 153 168 C130 120 90 60 62 0 Z" fill="#D4B55A"></path></svg>
+        <div style="display:flex;flex-direction:column;gap:2px"><span style="font-family:'Lato',system-ui,sans-serif;font-weight:700;font-size:30px;letter-spacing:0.005em;line-height:1.15">Smart Business Performance</span><span style="font-size:19px;font-weight:500;color:#9FB0C6;line-height:1.2">Inteligencia para decisiones</span></div>
+      </div>
+      <nav style="display:flex;flex-wrap:wrap;gap:12px">
+        <a class="nav-btn" href="#que-hacemos">Qué hacemos</a>
+        <a class="nav-btn" href="#proyectos">Proyectos</a>
+        <a class="nav-btn" href="#equipo">Fundador</a>
+        <a class="nav-btn nav-btn-main" href="#contacto">Contacto</a>
+      </nav>
+    </div>
+    <div style="padding:88px 0 112px">
+      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
+      <div class="hero-copy" style="flex:1 1 0;min-width:0;max-width:660px">
+        <h1 style="margin:0;font-family:'Lato',system-ui,sans-serif;font-weight:900;font-size:clamp(36px,7vw,66px);line-height:1.04;letter-spacing:-0.025em">Te ayudamos a <span style="color:#D4B55A">integrar tecnología</span> en tu vida y en tu negocio.</h1>
+        <p style="margin:28px 0 0;font-size:19px;line-height:1.65;color:#B7C2D1;max-width:540px">En SBP ayudamos a personas y negocios a incorporar la tecnología en su día a día para hacerlo más simple. Esto es lo que hemos construido.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:40px">
+          <a class="hbtn" href="#proyectos" style="display:inline-flex;align-items:center;min-height:52px;padding:0 32px;background:#D4B55A;color:#131F32;border-radius:12px;font-weight:700;text-decoration:none">Ver proyectos</a>
+          <a class="hbtn hbtn2" href="#contacto" style="display:inline-flex;align-items:center;min-height:52px;padding:0 32px;border:1.5px solid #D4B55A;color:#D4B55A;border-radius:12px;font-weight:700;text-decoration:none">Conversemos</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><svg viewBox="0 0 480 480" width="460" height="460" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="hg" gradientUnits="userSpaceOnUse" x1="240" y1="0" x2="420" y2="0"><stop offset="0" stop-color="#D4B55A"/><stop offset="1" stop-color="#7ADFB0"/></linearGradient></defs><circle cx="240" cy="240" r="100" fill="none" stroke="#D4B55A" stroke-opacity=".2"/><circle cx="240" cy="240" r="140" fill="none" stroke="#D4B55A" stroke-opacity=".14" stroke-dasharray="3 7"/><circle cx="240" cy="240" r="180" fill="none" stroke="#D4B55A" stroke-opacity=".1"/><circle class="sunpulse" cx="240" cy="240" r="54" fill="none" stroke="#D4B55A" stroke-width="2"/><g transform="rotate(-40 240 240)"><g class="orb" style="--T:18s"><line x1="240" y1="240" x2="340" y2="240" stroke="url(#hg)" stroke-width="2.5" stroke-linecap="round" opacity=".55"/><g transform="translate(340 240)"><g transform="rotate(40)"><g class="ctr" style="--T:18s"><circle r="28" fill="#1B2A42" stroke="#7ADFB0" stroke-width="2"/><circle r="6" fill="#7ADFB0"/><text y="54" text-anchor="middle" font-family="Lato,system-ui,sans-serif" font-size="15" font-weight="700" fill="#D7DEE8">Tu vida</text></g></g></g></g></g><g transform="rotate(200 240 240)"><g class="orb" style="--T:30s"><line x1="240" y1="240" x2="380" y2="240" stroke="url(#hg)" stroke-width="2.5" stroke-linecap="round" opacity=".55"/><g transform="translate(380 240)"><g transform="rotate(-200)"><g class="ctr" style="--T:30s"><circle r="28" fill="#1B2A42" stroke="#7ADFB0" stroke-width="2"/><circle r="6" fill="#7ADFB0"/><text y="54" text-anchor="middle" font-family="Lato,system-ui,sans-serif" font-size="15" font-weight="700" fill="#D7DEE8">Tu negocio</text></g></g></g></g></g><g transform="rotate(80 240 240)"><g class="orb" style="--T:44s"><line x1="240" y1="240" x2="420" y2="240" stroke="url(#hg)" stroke-width="2.5" stroke-linecap="round" opacity=".55"/><g transform="translate(420 240)"><g transform="rotate(-80)"><g class="ctr" style="--T:44s"><circle r="28" fill="#1B2A42" stroke="#7ADFB0" stroke-width="2"/><circle r="6" fill="#7ADFB0"/><text y="54" text-anchor="middle" font-family="Lato,system-ui,sans-serif" font-size="15" font-weight="700" fill="#D7DEE8">Tecnología</text></g></g></g></g></g><circle cx="240" cy="240" r="54" fill="#D4B55A"/><g transform="translate(206.5 201) scale(.42)"><path d="M62 0 L0 146 C30 112 62 86 80 86 C86 86 88 90 92 96 L155 178 C158 180 157 176 153 168 C130 120 90 60 62 0 Z" fill="#131F32"/></g></svg></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- QUÉ HACEMOS -->
+<div id="que-hacemos" style="max-width:1120px;margin:0 auto;padding:96px 32px 40px">
+  <div class="rv" style="font-size:13px;letter-spacing:0.14em;text-transform:uppercase;color:#8A6D1F;font-weight:600">Qué hacemos</div>
+  <h2 class="rv" style="margin:12px 0 0;font-family:'Lato',system-ui,sans-serif;font-size:40px;line-height:1.1;letter-spacing:-0.01em;max-width:720px">Ayudamos a integrar la tecnología donde más la necesitas.</h2>
+  <div class="stg" style="display:flex;flex-wrap:wrap;gap:24px;margin-top:48px">
+    <div class="rv" style="flex:1 1 300px;min-width:0;background:#FFFFFF;border:1px solid #DDE1E6;border-radius:16px;padding:32px">
+      <div style="font-family:'Lato',system-ui,sans-serif;font-size:14px;font-weight:600;color:#8A6D1F">01</div>
+      <h3 style="margin:12px 0 10px;font-family:'Lato',system-ui,sans-serif;font-size:22px">Integramos tecnología en tu vida personal</h3>
+      <p style="margin:0;line-height:1.6;color:#4A5568">Te ayudamos a incorporar herramientas digitales en tu rutina para que las tareas del día a día sean más simples.</p>
+    </div>
+    <div class="rv" style="flex:1 1 300px;min-width:0;background:#FFFFFF;border:1px solid #DDE1E6;border-radius:16px;padding:32px">
+      <div style="font-family:'Lato',system-ui,sans-serif;font-size:14px;font-weight:600;color:#8A6D1F">02</div>
+      <h3 style="margin:12px 0 10px;font-family:'Lato',system-ui,sans-serif;font-size:22px">Integramos tecnología en tu negocio</h3>
+      <p style="margin:0;line-height:1.6;color:#4A5568">Integramos tecnología en tu pyme para crear valor de negocio: la aplicamos donde más impacto tiene, ya sea para decidir mejor, ordenar la operación o hacerla más eficiente.</p>
+    </div>
+    <div class="rv" style="flex:1 1 300px;min-width:0;background:#FFFFFF;border:1px solid #DDE1E6;border-radius:16px;padding:32px">
+      <div style="font-family:'Lato',system-ui,sans-serif;font-size:14px;font-weight:600;color:#8A6D1F">03</div>
+      <h3 style="margin:12px 0 10px;font-family:'Lato',system-ui,sans-serif;font-size:22px">Integramos inteligencia artificial</h3>
+      <p style="margin:0;line-height:1.6;color:#4A5568">Incorporamos agentes de IA que apoyan la recolección, el manejo y la presentación de datos, y el análisis de las operaciones.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ORIGEN -->
+<div id="origen" style="background:#EFEBDD;margin-top:56px">
+  <div style="max-width:1120px;margin:0 auto;padding:80px 32px;display:flex;flex-wrap:wrap;gap:40px 64px;align-items:flex-start">
+    <div style="flex:1 1 320px;min-width:0">
+      <div class="rv" style="font-size:13px;letter-spacing:0.14em;text-transform:uppercase;color:#8A6D1F;font-weight:600">Por qué nació SBP</div>
+      <h2 class="rv" style="margin:12px 0 0;font-family:'Lato',system-ui,sans-serif;font-size:40px;line-height:1.1;letter-spacing:-0.01em">Nació del interés por poner a prueba lo aprendido.</h2>
+    </div>
+    <div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:20px">
+      <p class="rv" style="margin:0;font-size:20px;line-height:1.6">Smart Business Performance nació del interés y la motivación por poner a prueba los aprendizajes de una formación universitaria que combina el manejo de la información con la gestión de las organizaciones, y que por eso se mueve entre la tecnología y los negocios.</p>
+      <p class="rv" style="margin:0;font-size:20px;line-height:1.6;color:#4A5568">También surgió de la percepción de que la tecnología y estos aprendizajes no se limitan a las grandes empresas ni a los sistemas complejos, sino que pueden aportar valor en el día a día de las personas y en los negocios de menor tamaño.</p>
+    </div>
+  </div>
+</div>
+
+<!-- PROYECTOS -->
+<div id="proyectos" style="max-width:1120px;margin:0 auto;padding:72px 32px 40px">
+  <div class="rv" style="font-size:13px;letter-spacing:0.14em;text-transform:uppercase;color:#8A6D1F;font-weight:600">Proyectos</div>
+  <h2 class="rv" style="margin:12px 0 0;font-family:'Lato',system-ui,sans-serif;font-size:40px;line-height:1.1;letter-spacing:-0.01em;max-width:720px">Lo que hemos lanzado con SBP.</h2>
+
+  <div class="rv" style="margin-top:48px"><div style="display:flex;align-items:center;gap:16px"><h3 style="margin:0;font-family:'Lato',system-ui,sans-serif;font-size:26px;font-weight:700">Proyectos propios</h3><div style="flex:1;height:1px;background:#C9CED6"></div></div><p style="margin:8px 0 0;color:#4A5568;line-height:1.5">Lo que creamos desde SBP.</p></div>
+  <div class="rv rv-s" style="display:flex;flex-wrap:wrap;gap:40px;align-items:stretch;margin-top:24px;background:#131F32;color:#F6F7F4;border-radius:20px;padding:40px">
+    <div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:16px">
+      <span style="align-self:flex-start;font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#131F32;background:#7ADFB0;border-radius:999px;padding:6px 12px">Temporada de verano</span>
+      <div style="display:flex;align-items:center;gap:16px"><div style="flex:none;position:relative;width:56px;height:56px;border-radius:14px;overflow:hidden;background:#F2EEE2"><img src="./assets/5767fac1630a9c982cba0f1ffe382c77.jpg" alt="Logo de LimpIA" style="position:absolute;width:191px;height:191px;left:-20px;top:-67px"></div><h3 style="margin:0;font-family:'Lato',system-ui,sans-serif;font-size:44px;letter-spacing:-0.01em">LimpIA</h3></div>
+      <p style="margin:0;font-size:18px;line-height:1.6;color:#C9D1DC">Limpieza de recambios de Airbnb en La Serena y Coquimbo. El cliente cotiza en línea marcando solo lo que quiere limpiar, con un precio claro según el tamaño del departamento y los extras elegidos.</p>
+      <p style="margin:0;font-size:16px;line-height:1.6;color:#9FB0C6">A futuro, el servicio incorporará robots de limpieza automáticos, de ahí su nombre.</p>
+      <div style="margin-top:auto;padding-top:8px"><a href="https://limpia-sbp.netlify.app" style="display:inline-flex;align-items:center;min-height:48px;padding:0 28px;background:#D4B55A;color:#131F32;border-radius:10px;font-weight:600;text-decoration:none">Abrir cotizador</a></div>
+    </div>
+    <div style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:12px;justify-content:center">
+      <div style="padding:18px 22px;border:1px solid #2F4160;border-radius:12px;background:#1B2A42"><div style="font-size:13px;color:#9FB0C6">Cómo funciona</div><div style="margin-top:6px;font-size:17px;line-height:1.5">1. Describes tu departamento: dormitorios, baños y metros cuadrados.</div></div>
+      <div style="padding:18px 22px;border:1px solid #2F4160;border-radius:12px;background:#1B2A42"><div style="margin-top:0;font-size:17px;line-height:1.5">2. Marcas solo lo que quieres limpiar.</div></div>
+      <div style="padding:18px 22px;border:1px solid #2F4160;border-radius:12px;background:#1B2A42"><div style="margin-top:0;font-size:17px;line-height:1.5">3. Recibes tu cotización al instante y reservas con 12 horas de anticipación.</div></div>
+    </div>
+  </div>
+
+  <div class="pair" style="margin-top:24px">
+    <div class="pcard rv rv-l" style="flex:1 1 0;min-width:0;background:#131F32;color:#F6F7F4;border-radius:20px;padding:40px;display:flex;flex-direction:column;gap:14px">
+      <span style="align-self:flex-start;font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#131F32;background:#7ADFB0;border-radius:999px;padding:6px 12px"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#131F32;margin-right:8px;vertical-align:middle"></span>Disponible · PWA</span>
+      <div style="display:flex;align-items:center;gap:16px"><img src="./assets/1b7b1bd0d7a422f80a6236a893f2642e.png" alt="Logo de Gritfy" style="flex:none;width:56px;height:56px;border-radius:14px;object-fit:cover"><h3 style="margin:0;font-family:'Lato',system-ui,sans-serif;font-size:34px">Gritfy</h3></div>
+      <p style="margin:0;line-height:1.6;color:#C9D1DC">PWA (aplicación web progresiva) en español para empezar a entrenar fuerza sin pagar un gimnasio. Arma tu plan según tu objetivo y el equipo que tengas, te guía serie a serie con fotos de cada ejercicio y guarda tu historial y tu racha semanal.</p>
+      <p style="margin:0;line-height:1.6;color:#C9D1DC">Funciona en iPhone y Android directo desde el navegador, sin tiendas de aplicaciones. Se conecta con Alimo para estimar las calorías que quemas, y fue construida de principio a fin con ayuda de inteligencia artificial.</p>
+      <div style="margin-top:auto;padding-top:8px"><a href="https://gritfy.web.app" style="display:inline-flex;align-items:center;min-height:48px;padding:0 28px;background:#D4B55A;color:#131F32;border-radius:10px;font-weight:700;text-decoration:none">Abrir Gritfy</a></div>
+    </div>
+    <div class="thread"><span class="thread-line"></span><span class="thread-node"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#131F32" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1.7 1.7"></path><path d="M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1.7-1.7"></path></svg></span><span class="thread-cap">Juntas<br>funcionan mejor</span></div>
+    <div class="pcard rv rv-r" style="flex:1 1 0;min-width:0;background:#131F32;color:#F6F7F4;border-radius:20px;padding:40px;display:flex;flex-direction:column;gap:14px">
+      <span style="align-self:flex-start;font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#131F32;background:#7ADFB0;border-radius:999px;padding:6px 12px"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#131F32;margin-right:8px;vertical-align:middle"></span>Disponible · PWA</span>
+      <div style="display:flex;align-items:center;gap:16px"><img src="./assets/10367337d11e3be1fbfe35ae307dc06b.png" alt="Logo de Alimo" style="flex:none;width:56px;height:56px;border-radius:14px;object-fit:cover"><h3 style="margin:0;font-family:'Lato',system-ui,sans-serif;font-size:34px">Alimo</h3></div>
+      <p style="margin:0;line-height:1.6;color:#C9D1DC">App de nutrición para comer bien con alimentos comunes y baratos de Chile. Calcula tus metas diarias según tu objetivo (bajar grasa, mantener peso, recomposición o ganar músculo) y arma el día completo con un botón, con una compra corta y económica.</p>
+      <p style="margin:0;line-height:1.6;color:#C9D1DC">Incluye registro de comidas con más de 200 alimentos y platos chilenos, lista de compras con costo estimado según precios de referencia de ODEPA, estadísticas semanales y mensuales, dietas vegetariana, vegana y celíaca, y ARA, una asistente que responde dudas de nutrición.</p>
+      <p style="margin:0;line-height:1.6;color:#C9D1DC">Es una PWA: se instala como app en iPhone y Android, y puede conectarse con Gritfy para ajustar las calorías de cada día según si entrenas.</p>
+      <div style="margin-top:auto;padding-top:8px"><a href="https://alimo.web.app" style="display:inline-flex;align-items:center;min-height:48px;padding:0 28px;background:#D4B55A;color:#131F32;border-radius:10px;font-weight:700;text-decoration:none">Abrir Alimo</a></div>
+    </div>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;gap:24px;margin-top:24px">
+    <div class="rv rv-l" style="flex:1 1 300px;min-width:0;background:#131F32;color:#F6F7F4;border-radius:20px;padding:40px;display:flex;flex-direction:column;gap:14px">
+      <span style="align-self:flex-start;font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#131F32;background:#FF9A4D;border-radius:999px;padding:6px 12px"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#131F32;margin-right:8px;vertical-align:middle"></span>En desarrollo</span>
+      <div style="display:flex;align-items:center;gap:16px"><div style="flex:none;position:relative;width:56px;height:56px;border-radius:14px;overflow:hidden;background:#11222A"><img src="./assets/5b0e55cc6349d5692701f377c0b822ba.jpg" alt="Logo de Remanso" style="position:absolute;height:112px;width:auto;left:-33px;top:-28px"></div><h3 style="margin:0;font-family:'Lato',system-ui,sans-serif;font-size:34px">Remanso</h3></div>
+      <p style="margin:0;line-height:1.6;color:#C9D1DC">Acompañante de IA para momentos de abrumo. Una aplicación web para cuando te sientes abrumado, ansioso, triste o agotado y necesitas un espacio de calma. No reemplaza una terapia ni a un profesional de salud mental, y invita a buscar ayuda cuando el malestar es intenso o persistente.</p>
+      <p style="margin:0;line-height:1.6;color:#C9D1DC">Incluye un chat con un asistente de IA de tono cercano que te ayuda a ponerle nombre a lo que sientes, un ejercicio de respiración guiada que la app elige tras tres preguntas rápidas y un ejercicio de anclaje sensorial. La conversación se guarda solo en tu dispositivo y puedes borrarla cuando quieras.</p>
+      <p style="margin:0;line-height:1.6;color:#C9D1DC">Sus técnicas se basan en estudios sobre respiración lenta, escucha reflexiva y regulación emocional. La seguridad es parte central del diseño, con un botón de ayuda urgente siempre visible con las líneas chilenas de emergencia.</p>
+      <div style="margin-top:auto;padding-top:8px"><span style="display:inline-flex;align-items:center;min-height:48px;padding:0 28px;border:1.5px dashed #FF9A4D;color:#FF9A4D;border-radius:10px;font-weight:700">En desarrollo</span></div>
+    </div>
+    <div class="rv rv-r" style="flex:1 1 300px;min-width:0;background:#131F32;color:#F6F7F4;border-radius:20px;padding:40px;display:flex;flex-direction:column;gap:14px">
+      <span style="align-self:flex-start;font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#131F32;background:#FF9A4D;border-radius:999px;padding:6px 12px"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#131F32;margin-right:8px;vertical-align:middle"></span>En desarrollo</span>
+      <div style="display:flex;align-items:center;gap:16px"><h3 style="margin:0;font-family:'Lato',system-ui,sans-serif;font-size:34px">E-mind</h3></div>
+      <p style="margin:0;line-height:1.6;color:#C9D1DC">Plataforma web para psicólogos y pacientes en Chile. Ayuda a los psicólogos a independizar su consulta privada, resolviendo la agenda, los pagos y las fichas de pacientes para que puedan dedicarse a atender, y a los pacientes a encontrar y agendar a su psicólogo directamente.</p>
+      <p style="margin:0;line-height:1.6;color:#C9D1DC">Los pacientes cuentan con ARA, un asistente que les hace algunas preguntas para ayudarlos a elegir al psicólogo más adecuado. Agendan su cita, pagan directamente al psicólogo por transferencia y, cuando él confirma el pago, la cita queda agendada. Entre sesiones tienen un diario guiado que le envía un resumen automático a su psicólogo.</p>
+      <p style="margin:0;line-height:1.6;color:#C9D1DC">Cada psicólogo fija su precio y maneja su agenda y a sus pacientes desde un solo lugar. Para tener un perfil aprobado se verifica su identidad y su inscripción en el Registro Nacional de Prestadores Individuales de Salud, y los datos de los pacientes solo los ve cuando existe una cita.</p>
+      <p style="margin:0;line-height:1.6;color:#C9D1DC">Es gratuita desde el inicio y no cobra mensualidad. Es una PWA, así que se puede instalar en el teléfono como acceso directo. Hoy existe una primera versión y se trabaja en una segunda que la deja totalmente propia.</p>
+      <div style="margin-top:auto;padding-top:8px"><span style="display:inline-flex;align-items:center;min-height:48px;padding:0 28px;border:1.5px dashed #FF9A4D;color:#FF9A4D;border-radius:10px;font-weight:700">En desarrollo</span></div>
+    </div>
+  </div>
+  <div class="rv" style="margin-top:56px"><div style="display:flex;align-items:center;gap:16px"><h3 style="margin:0;font-family:'Lato',system-ui,sans-serif;font-size:26px;font-weight:700">Proyectos con terceros</h3><div style="flex:1;height:1px;background:#C9CED6"></div></div><p style="margin:8px 0 0;color:#4A5568;line-height:1.5">Negocios a los que ayudamos a integrar tecnología.</p></div>
+  <div style="display:flex;flex-wrap:wrap;gap:24px;margin-top:24px">
+    <div class="rv" style="flex:1 1 300px;max-width:540px;min-width:0;background:#131F32;color:#F6F7F4;border-radius:20px;padding:40px;display:flex;flex-direction:column;gap:14px">
+      <span style="align-self:flex-start;font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#131F32;background:#FF9A4D;border-radius:999px;padding:6px 12px"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#131F32;margin-right:8px;vertical-align:middle"></span>En desarrollo</span>
+      <h3 style="margin:0;font-family:'Lato',system-ui,sans-serif;font-size:34px">Dulce Perú</h3>
+      <p style="margin:0;line-height:1.6;color:#C9D1DC">Pastelería de barrio a la que SBP le ofreció integrar tecnología para apoyar sus procesos. El primer entregable es un sitio web propio, actualmente en desarrollo.</p>
+      <div style="margin-top:auto;padding-top:8px"><span style="display:inline-flex;align-items:center;min-height:48px;padding:0 28px;border:1.5px dashed #FF9A4D;color:#FF9A4D;border-radius:10px;font-weight:700">En desarrollo</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- EQUIPO -->
+<div id="equipo" style="max-width:1120px;margin:0 auto;padding:72px 32px 40px">
+  <div class="rv" style="font-size:13px;letter-spacing:0.14em;text-transform:uppercase;color:#8A6D1F;font-weight:600">Fundador</div>
+  <h2 class="rv" style="margin:12px 0 0;font-family:'Lato',system-ui,sans-serif;font-size:40px;line-height:1.1;letter-spacing:-0.01em;max-width:720px">La persona detrás de SBP.</h2>
+  <div style="display:flex;flex-wrap:wrap;margin-top:48px">
+    <div class="rv rv-s" style="flex:1 1 360px;max-width:1120px;box-sizing:border-box;min-width:0;display:flex;gap:40px;flex-wrap:wrap;align-items:center;background:#FFFFFF;border:1px solid #DDE1E6;border-radius:20px;padding:40px;box-shadow:0 16px 40px rgba(19,31,50,.10)">
+      <div style="flex:none;width:260px;max-width:100%;aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:#F2EEE2;box-shadow:0 8px 24px rgba(19,31,50,.14)"><img src="assets/4a1fb4ed265dc0bb78f81ca95f70d58f.jpg" alt="Martín Marín, fundador de SBP" style="width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block"/></div>
+      <div style="flex:1 1 300px;min-width:0"><div style="font-family:'Lato',system-ui,sans-serif;font-size:34px;line-height:1.1;font-weight:700">Martín Marín</div><div style="margin-top:6px;font-size:15px;color:#6B5314;font-weight:700;letter-spacing:.04em;text-transform:uppercase">Fundador</div><p style="margin:16px 0 0;line-height:1.65;color:#4A5568;font-size:18px">Estudiante de Ingeniería en Información y Control de Gestión de la Facultad de Economía y Negocios de la Universidad de Chile. Fundó SBP y lleva adelante sus proyectos, desde la idea hasta su lanzamiento. Es quien representa a la empresa frente a clientes y público.</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACTO -->
+<div id="vida" style="max-width:1120px;margin:0 auto;padding:8px 32px 0"><div class="rv" style="font-size:13px;letter-spacing:0.14em;text-transform:uppercase;color:#8A6D1F;font-weight:600">Más allá del trabajo</div><h3 class="rv" style="margin:10px 0 0;font-family:'Lato',system-ui,sans-serif;font-size:20px;line-height:1.25;letter-spacing:-0.01em;max-width:720px">La misma energía de sus proyectos, fuera de ellos.</h3><p class="rv" style="margin:8px 0 0;line-height:1.55;color:#4A5568;font-size:15px;max-width:720px">Fútbol con amigos, tenis, paddle surf, montaña y maratones: salir y compartir al aire libre.</p><div class="gal2" style="margin-top:18px"><div class="gr gr1"><figure class="rv gal-i" style="--r:0.807"><img src="assets/a8aad0bd374e4e9040d0ce1e29226ded.jpg" alt="Montaña y cascadas" loading="lazy" style="object-position:50% 60%"/><figcaption>Montaña y cascadas</figcaption></figure><figure class="rv gal-i" style="--r:0.818"><img src="assets/6836148c158befc3523e0f9866f53f0a.jpg" alt="Paddle surf nocturno" loading="lazy" style="object-position:50% 0%"/><figcaption>Paddle surf nocturno</figcaption></figure><figure class="rv gal-i" style="--r:0.75"><img src="assets/29a42ef3fb5dc937cde251931db0bbaa.jpg" alt="Sandboard en el desierto" loading="lazy" style="object-position:50% 28%"/><figcaption>Sandboard en el desierto</figcaption></figure><figure class="rv gal-i ls" style="--r:1.774"><img src="assets/27427a564807dad8ef243af18e6a9148.jpg" alt="Tenis" loading="lazy" style="object-position:50% 50%"/><figcaption>Tenis</figcaption></figure></div><div class="gr gr2"><figure class="rv gal-i" style="--r:0.75"><img src="assets/d60f7c471a8ad35423261739ca028dfc.jpg" alt="Maratón" loading="lazy" style="object-position:50% 100%"/><figcaption>Maratón</figcaption></figure><figure class="rv gal-i ls" style="--r:1.436"><img src="assets/b548d1005e26e875bd2d11dea2e94cc8.jpg" alt="Futbolito con amigos" loading="lazy" style="object-position:50% 35%"/><figcaption>Futbolito con amigos</figcaption></figure><figure class="rv gal-i ls" style="--r:1.775"><img src="assets/64d4291250e231ebbf8cc79a4af08bcf.jpg" alt="Billar con amigos" loading="lazy" style="object-position:50% 40%"/><figcaption>Billar con amigos</figcaption></figure></div></div></div></div>
+
+<div id="contacto" style="max-width:1120px;margin:0 auto;padding:72px 32px 96px">
+  <div class="rv rv-s" style="background:#D4B55A;color:#131F32;border-radius:20px;padding:48px 28px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between">
+    <div style="flex:1 1 420px;min-width:0">
+      <h2 style="margin:0;font-family:'Lato',system-ui,sans-serif;font-size:clamp(28px,6vw,36px);line-height:1.1">¿Tienes un negocio o una idea que la tecnología pueda simplificar?</h2>
+      <p style="margin:14px 0 0;font-size:17px;line-height:1.6">Cuéntanos y vemos cómo ayudarte.</p>
+    </div>
+    <div style="flex:1 1 280px;max-width:420px;min-width:0;display:flex;flex-direction:column;gap:12px">
+      <a href="mailto:generalsbp01@gmail.com" style="display:flex;align-items:center;gap:16px;background:#131F32;color:#FFFFFF;border-radius:12px;padding:16px 24px;text-decoration:none;box-sizing:border-box;width:100%"><svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true" style="flex:none"><rect x="4" y="9" width="40" height="30" rx="4" fill="#fff"/><path d="M4 13v22a4 4 0 004 4h4V19z" fill="#4285F4"/><path d="M44 13v22a4 4 0 01-4 4h-4V19z" fill="#34A853"/><path d="M4 13l20 15L44 13" fill="none" stroke="#EA4335" stroke-width="5" stroke-linejoin="round"/></svg><span style="display:flex;flex-direction:column;gap:2px;min-width:0"><span style="font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:#D4B55A;font-weight:700">Correo</span><span style="font-size:18px;font-weight:700;overflow-wrap:anywhere">generalsbp01@gmail.com</span></span></a>
+      <a href="tel:+56944100640" style="display:flex;align-items:center;gap:16px;background:#131F32;color:#FFFFFF;border-radius:12px;padding:16px 24px;text-decoration:none;box-sizing:border-box;width:100%"><svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true" style="flex:none"><rect width="48" height="48" rx="10" fill="#7ADFB0"/><g transform="translate(9 9) scale(1.25)"><path fill="#131F32" d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></g></svg><span style="display:flex;flex-direction:column;gap:2px;min-width:0"><span style="font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:#D4B55A;font-weight:700">Teléfono de Martín</span><span style="font-size:20px;font-weight:700">+56 9 4410 0640</span></span></a>
+      <a href="https://www.linkedin.com/in/martin-marin-a12932225" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:center;gap:16px;background:#131F32;color:#FFFFFF;border-radius:12px;padding:16px 24px;text-decoration:none;box-sizing:border-box;width:100%"><svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true" style="flex:none"><rect width="48" height="48" rx="10" fill="#0A66C2"/><g transform="translate(9 9) scale(1.25)"><path fill="#fff" d="M6.94 5a2 2 0 11-4-.002 2 2 0 014 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68z"/></g></svg><span style="display:flex;flex-direction:column;gap:2px;min-width:0"><span style="font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:#D4B55A;font-weight:700">LinkedIn de Martín</span><span style="font-size:18px;font-weight:700">Martín Marín</span></span></a>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div style="border-top:1px solid #DDE1E6">
+  <div style="max-width:1120px;margin:0 auto;padding:28px 32px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:14px;color:#4A5568">
+    <span>© 2026 Smart Business Performance (SBP)</span>
+    <span>La Serena · Santiago, Chile</span>
+  </div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1360,"height":3900}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
